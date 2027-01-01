@@ -3,8 +3,7 @@ document.getElementById("footer").innerHTML=`
 <div><h2>Aparna's Hair &<br>Makeup Studio</h2><p>Your Beauty, Our Passion.</p>
 <p>Bridal makeup, hair styling, skin care and relaxing spa treatments, made specially for you.</p>
 <p>⭐ Rated 4.7 on Google · 56 Reviews</p></div>
-<div><h3>Quick Links</h3>
-<a href="index.html">Home</a><a href="services.html">Our Services</a>
+<div><h3>Quick Links</h3><a href="index.html">Home</a><a href="services.html">Our Services</a>
 <a href="gallery.html">Bridal Gallery</a><a href="contact.html">Book Appointment</a></div>
 <div><h3>Contact Us</h3>
 <p>📍 6, Yugay Mangal Complex, Gulawani Maharaj Road, Bharatkunj-2, Kothrud, Pune 411052</p>
