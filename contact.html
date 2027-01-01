@@ -3,70 +3,107 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Contact | Aparna's Hair & Makeup Studio</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}body{font-family:Georgia,serif;color:#123f3c;background:#dce6eb;overflow-x:hidden}
-header{padding:14px 5%;display:flex;justify-content:space-between;align-items:center;background:#fff;position:sticky;top:0;z-index:10;gap:10px}
-.logo{font-size:26px;font-weight:bold;color:#123f3c;text-decoration:none;line-height:1.1}.logo small{display:block;font-size:13px;font-weight:normal}
-nav{display:flex;gap:16px}nav a{color:#123f3c;text-decoration:none;font-family:Arial;font-weight:bold;font-size:14px;white-space:nowrap}
-.hero{padding:55px 5% 25px;text-align:center}.hero h1{font-size:clamp(34px,5vw,48px);font-weight:normal}.hero p{font-family:Arial;font-weight:bold;margin-top:12px}
-.wrap{padding:25px 5% 55px;max-width:1200px;margin:auto}
-.top-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:22px;align-items:start}
-.box{background:#fff;padding:30px;box-shadow:0 10px 30px rgba(18,63,60,.10)}
-.box h3{font-size:28px;font-weight:normal;margin-bottom:8px}.box .sub{font-family:Arial;font-size:14px;line-height:1.6}
-label{font-family:Arial;font-weight:bold;font-size:14px;display:block;margin-top:16px}
-input,select,textarea{width:100%;padding:13px;margin-top:6px;border:1px solid #b8c9d1;font-family:Arial;font-size:15px;background:#f7fbfc}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.btn{display:block;width:100%;background:#7a6400;color:#fff;padding:15px;border:0;text-decoration:none;font-family:Arial;font-weight:bold;text-align:center;margin-top:18px;cursor:pointer;font-size:15px}
-.btn.green{background:#25d366}.btn.dark{background:#123f3c}
-.info-card{background:#123f3c;color:#fff;padding:26px;margin-bottom:18px}
-.info-card h3{font-size:24px;font-weight:normal;margin-bottom:12px;color:#e8c766}
-.info-card p,.info-card a{font-family:Arial;color:#fff;text-decoration:none;display:block;line-height:1.7;font-size:14px;margin-bottom:8px}
-.map{margin-top:22px;background:#fff;padding:18px;box-shadow:0 10px 30px rgba(18,63,60,.10)}
-.map h3{font-size:28px;font-weight:normal;margin:8px 8px 16px}iframe{width:100%;height:360px;border:0;display:block}
-.work{background:#b8c9d1;padding:55px 5%}.work-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center;max-width:1200px;margin:auto}
-.work img{width:100%;height:560px;object-fit:cover;object-position:center 20%;display:block}
-.work h2{font-size:clamp(32px,4vw,44px);font-weight:normal;margin-bottom:16px}.work p{font-family:Arial;font-weight:bold;line-height:1.7}
-footer{background:#123f3c;color:#fff;padding:50px 5% 25px;line-height:1.8}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1.5fr;gap:35px;max-width:1200px;margin:auto}
-footer h2{font-size:30px;font-weight:normal}footer h3{font-size:22px;font-weight:normal;margin-bottom:14px;color:#e8c766}
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:Georgia,serif;color:#123f3c;overflow-x:hidden}
+.top-run{background:#111;color:#fff;overflow:hidden;white-space:nowrap;padding:8px 0;font-family:Arial;font-weight:bold;font-size:14px}
+.top-track{display:inline-flex;gap:35px;animation:run 20s linear infinite}
+@keyframes run{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+header{padding:14px 4%;display:flex;justify-content:space-between;align-items:center;background:#fff;position:sticky;top:0;z-index:10;gap:10px}
+.logo{font-size:30px;font-weight:normal;color:#123f3c;text-decoration:none;line-height:1.1}.logo small{display:block;font-size:13px;margin-left:42px}
+nav{display:flex;gap:42px}nav a{color:#123f3c;text-decoration:none;font-family:Arial;font-weight:bold;font-size:14px;white-space:nowrap}
+.hero{background:#d7e1e8;text-align:center;padding:55px 5%}
+.hero h1{font-size:clamp(38px,5vw,60px);font-weight:normal}
+.hero p{font-family:Arial;font-weight:bold;margin-top:14px;line-height:1.6}
+.contact{background:#fff;padding:55px 5%}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;max-width:1150px;margin:auto;align-items:start}
+.contact h2{font-size:34px;font-weight:normal;margin-bottom:18px}
+.contact p{font-family:Arial;line-height:1.8;margin-bottom:14px}
+.contact a{color:#123f3c}
+form{display:grid;gap:14px}
+label{font-family:Arial;font-weight:bold;font-size:14px}
+input,select,textarea{width:100%;padding:14px;border:1px solid #b8c9d1;font-family:Arial;font-size:15px;margin-top:6px;background:#fff;color:#123f3c}
+.btn{display:block;background:#7a6400;color:#fff;padding:15px;text-decoration:none;font-family:Arial;font-weight:bold;text-align:center;border:0;cursor:pointer;font-size:15px;width:100%}
+.work{background:#b8c9d1;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.work img{width:100%;height:100%;min-height:560px;object-fit:cover;object-position:center 20%;display:block}
+.work-text{padding:60px 8%;display:flex;flex-direction:column;justify-content:center}
+.work-text h2{font-size:clamp(34px,4vw,52px);font-weight:normal;line-height:1.1}
+.work-text p{font-family:Arial;line-height:1.8;margin:20px 0 26px}
+.work .btn{max-width:360px;text-align:left;padding:15px 18px}
+footer{background:#123f3c;color:#fff;padding:50px 5% 25px;line-height:1.8}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1.5fr;gap:35px;max-width:1200px;margin:auto}
+footer h2{font-size:30px;margin:0}footer h3{font-size:22px;font-weight:normal;margin-bottom:14px;color:#e8c766}
 footer p,footer a{font-family:Arial;color:#dce6eb;text-decoration:none;display:block;font-size:14px;margin-bottom:8px}
 .copy{text-align:center;font-family:Arial;font-size:13px;margin-top:40px;padding-top:20px;border-top:1px solid #2a5a56;color:#b8c9d1}
 .whatsapp{position:fixed;right:16px;bottom:16px;background:#25d366;color:#fff;padding:13px 19px;border-radius:30px;text-decoration:none;font-family:Arial;font-weight:bold;z-index:20}
-@media(max-width:900px){.top-grid,.work-grid{grid-template-columns:1fr}}
-@media(max-width:700px){.footer-grid,.two{grid-template-columns:1fr}.work img{height:420px}nav{gap:9px}nav a{font-size:11px}.logo{font-size:18px}.box{padding:22px}}
+@media(max-width:700px){
+header{flex-direction:column;gap:8px}.logo{font-size:24px}nav{gap:18px}nav a{font-size:12px}
+.contact-grid{grid-template-columns:1fr;gap:35px}
+.work{grid-template-columns:1fr}.work img{min-height:0;height:62vh;object-position:center top}
+.work-text{padding:40px 6%}.work .btn{max-width:none;text-align:center}
+.footer-grid{grid-template-columns:1fr}
+}
 </style></head><body>
-<header><a class="logo" href="index.html">🌿 Aparna's<small>Hair & Makeup Studio</small></a>
-<nav><a href="index.html">Home</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav></header>
-<section class="hero"><h1>Book Appointment</h1><p>Form bhara, amhi tumhala call / WhatsApp karu.</p></section>
-<section class="wrap"><div class="top-grid">
-<div class="box"><h3>Booking Form</h3><p class="sub">Tumchi date ani service sanga, amhi confirm karu.</p>
-<form action="https://formsubmit.co/shrutighate7@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="New Booking - Aparna Studio Website">
-<input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
-<div class="two">
-<div><label>Your Name</label><input type="text" name="Name" required placeholder="Enter your name"></div>
-<div><label>Mobile Number</label><input type="tel" name="Mobile" required placeholder="Enter mobile number"></div></div>
-<div class="two">
-<div><label>Select Service</label><select name="Service" required>
-<option value="">Select service</option><option>Bridal Makeup</option><option>HD Makeup</option><option>Airbrush Makeup</option></select></div>
-<div><label>Appointment Date</label><input type="date" name="Date" required></div></div>
-<label>Message</label><textarea name="Message" rows="4" placeholder="Anything we should know?"></textarea>
-<button class="btn" type="submit">Submit Booking ✦</button></form></div>
-<div>
-<div class="info-card"><h3>Visit Us</h3>
-<p>📍 6, Yugay Mangal Complex, Gulawani Maharaj Road, Bharatkunj-2, Kothrud, Pune 411052</p>
-<p>⭐ Rated 4.7 on Google · 56 Reviews</p></div>
-<div class="info-card"><h3>Talk To Us</h3>
-<a href="tel:+918625052814">📞 +91 86250 52814</a>
-<a href="https://www.instagram.com/aparna_makeover23" target="_blank">📷 @aparna_makeover23</a>
-<a class="btn green" href="https://wa.me/918625052814?text=Hi%2C%20I%20want%20to%20book%20an%20appointment">Book on WhatsApp ✦</a>
-<a class="btn dark" href="tel:+918625052814">Call Now ✦</a></div>
+
+<div class="top-run"><div class="top-track">
+<span>Bookings Open for Bridal Season ✦ Makeup ✦ Hairstyling ✦ Saree Draping ✦</span><span>/</span>
+<span>Bookings Open for Bridal Season ✦ Makeup ✦ Hairstyling ✦ Saree Draping ✦</span><span>/</span>
+<span>Bookings Open for Bridal Season ✦ Makeup ✦ Hairstyling ✦ Saree Draping ✦</span><span>/</span>
+<span>Bookings Open for Bridal Season ✦ Makeup ✦ Hairstyling ✦ Saree Draping ✦</span><span>/</span>
 </div></div>
-<div class="map"><h3>Find Us On Map</h3>
-<iframe src="https://www.google.com/maps?q=Aparna+Makeover+Kothrud+Pune&output=embed"></iframe>
-<a class="btn" href="https://www.google.com/maps/search/Aparna+Makeover+Kothrud+Pune" target="_blank">Get Directions ✦</a></div>
+
+<header>
+<nav><a href="services.html">Our Services</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact Us</a></nav>
+<a class="logo" href="index.html">🍂 Aparna's<small>Hair & Makeup Studio</small></a>
+</header>
+
+<section class="hero">
+<h1>Contact Us</h1>
+<p>Book your bridal makeup, hairstyling and saree draping in Kothrud, Pune.</p>
 </section>
-<section class="work"><div class="work-grid"><img src="gallery3.jpeg">
-<div><h2>See Our Work</h2><p>Browse bridal, HD and airbrush looks created for real brides, and see the finish that suits you before you decide.</p>
-<a class="btn" href="gallery.html">See the Gallery ✦</a></div></div></section>
+
+<section class="contact"><div class="contact-grid">
+<div>
+<h2>Book an Appointment</h2>
+<p><b>Studio:</b> Aparna's Hair & Makeup Studio, Kothrud, Pune</p>
+<p><b>WhatsApp:</b> <a href="https://wa.me/918625052814">+91 86250 52814</a></p>
+<p>Fill in the form and your booking details will open directly in WhatsApp. For bridal bookings, please book as early as possible because popular dates fill up quickly.</p>
+</div>
+
+<form onsubmit="sendWhatsApp(event)">
+<div><label>Your Name<input id="name" required placeholder="Enter your name"></label></div>
+<div><label>Phone Number<input id="phone" required placeholder="Enter your phone number"></label></div>
+<div><label>Service
+<select id="service">
+<option>Bridal Makeup</option><option>HD Makeup</option><option>Airbrush Makeup</option>
+<option>Hairstyling</option><option>Saree Draping</option><option>Other</option>
+</select></label></div>
+<div><label>Preferred Date<input id="date" type="date"></label></div>
+<div><label>Message<textarea id="message" rows="4" placeholder="Tell us about your function"></textarea></label></div>
+<button class="btn" type="submit">Send on WhatsApp &nbsp; +</button>
+</form>
+</div></section>
+
+<section class="work">
+<img src="work.jpeg">
+<div class="work-text">
+<h2>See Our Work</h2>
+<p>See our bridal, HD and airbrush looks before you book. Every look is created around your features, your outfit and your occasion.</p>
+<a class="btn" href="gallery.html">View Gallery &nbsp; +</a>
+</div>
+</section>
+
 <div id="footer"></div><script src="footer.js"></script><script src="animation.js"></script>
 <a class="whatsapp" href="https://wa.me/918625052814">WhatsApp</a>
+
+<script>
+function sendWhatsApp(e){
+e.preventDefault();
+var text="Hi, I want to book an appointment.%0A"
++"Name: "+encodeURIComponent(document.getElementById('name').value)+"%0A"
++"Phone: "+encodeURIComponent(document.getElementById('phone').value)+"%0A"
++"Service: "+encodeURIComponent(document.getElementById('service').value)+"%0A"
++"Date: "+encodeURIComponent(document.getElementById('date').value)+"%0A"
++"Message: "+encodeURIComponent(document.getElementById('message').value);
+window.open("https://wa.me/918625052814?text="+text,"_blank");
+}
+</script>
 </body></html>
